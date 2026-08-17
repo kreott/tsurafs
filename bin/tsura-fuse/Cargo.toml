@@ -1,0 +1,11 @@
+[package]
+name = "tsura-fuse"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fuser = "0.18.0"
+clap = { version = "=4.6.4", features = ["derive"] }
+tsura-core = { path = "../../tsura-core", features = ["fuse"]}
+env_logger = "0.11"
+log = "0.4.33"

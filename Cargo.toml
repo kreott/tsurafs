@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = [
+    "tsura-core",
+    "bin/tsura-mkfs",
+    "bin/tsura-fuse",
+]
